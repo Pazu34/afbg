@@ -1,3 +1,5 @@
+<img src="docs/icon.png" width="96" align="right" alt="Icône AFBG">
+
 # AFBG — All (you need) For BoardGaming
 
 Application Android (Kotlin + Jetpack Compose) qui regroupe les besoins récurrents autour des jeux de société.
